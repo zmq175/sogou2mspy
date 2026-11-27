@@ -30,3 +30,7 @@
 ```
 TEST_SCEL=样本.scel TEST_UDL=ChsPinyinUDL.dat副本 python3 -m unittest test_core
 ```
+
+## 许可证
+
+GPL-3.0，见 [LICENSE](LICENSE)。
