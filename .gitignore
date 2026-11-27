@@ -1,0 +1,7 @@
+__pycache__/
+config.json
+state.json
+backup/
+cache/
+*.dat
+*.scel
